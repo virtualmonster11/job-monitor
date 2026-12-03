@@ -1,18 +1,17 @@
 {
-  "Google": "1b8bf148a2ec15fa4af95df74ab3e7d8",
+  "Google": "82acaa5fca93e6077797b078d82954f5",
   "Amazon": "c5689b2bd088410ee78da8fd7ef9aa25",
-  "Apple": "5f2cd6a0c32a437265c55bfc491f9f9f",
+  "Apple": "0e72e53f4c62c7b665a5d9b93563c25a",
   "LinkedIn": "05cbf4214a1842077d2ab993585350b1",
-  "Qualcomm": "ba7d7655726757f5e813c643256a23a1",
+  "Qualcomm": "3a56d38e3a7ebfd9b2326ae47c3d4b00",
   "Oracle": "30162ed78b6c10f731411f2fc440c24f",
-  "Cisco": "fba8fe35d8603adc1b2d0feb14ea5be2",
+  "Cisco": "1cc084a022a8e88e90a93d39366a206e",
   "Texas Instruments": "80293b4ff94467c0484a58bc2894e211",
   "IBM": "a4b800c0ded3ce1bf5798c93eebbc508",
-  "SAP": "96804eab71f1b42cf482003ae8f1b15e",
+  "SAP": "0e56e1a8da62c58eea9a8eab06c6784d",
   "Stripe": [
-    "https://stripe.com/jobs/search?gh_jid=7962437|||Social Media, Customer Support Associate|||Bengaluru",
-    "https://stripe.com/jobs/search?gh_jid=8104748||| Credit Risk Operations Associate|||Bangalore ",
     "https://stripe.com/jobs/search?gh_jid=8076652|||Fraud Operations Associate (Mandarin Speaking)|||Bengaluru",
+    "https://stripe.com/jobs/search?gh_jid=8104748||| Credit Risk Operations Associate|||Bangalore ",
     "https://stripe.com/jobs/search?gh_jid=8420283|||Consumer Operations Associate |||Bengaluru"
   ],
   "Twilio": [
@@ -23,10 +22,11 @@
   ],
   "Rubrik": [
     "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283|||Product Management Intern|||Bangalore",
-    "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157|||Software Engineer (UI) - Winter Intern|||Bangalore",
-    "https://www.rubrik.com/company/careers/departments/job.8305308?gh_jid=8305308|||Payroll Industrial Trainee|||Bangalore"
+    "https://www.rubrik.com/company/careers/departments/job.8305308?gh_jid=8305308|||Payroll Industrial Trainee|||Bangalore",
+    "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157|||Software Engineer (UI) - Winter Intern|||Bangalore"
   ],
   "Groww": [
+    "https://job-boards.eu.greenhouse.io/groww/jobs/5056757101|||Associate - Influencer Marketing|||Bengaluru-VTP, India",
     "https://job-boards.eu.greenhouse.io/groww/jobs/5049076101|||Content - Intern|||Bengaluru, India"
   ],
   "Dropbox": [
@@ -42,7 +42,7 @@
   "Paytm": "b39887a676a28b12fc3979e806f591a3",
   "PhonePe": "185b9cf66f75f025ce5f55dbcaef91ef",
   "Zerodha": "dd58ca098f2d2e0fedb034b441ae4464",
-  "Angel One": "1dbbc323b8db5e9ef5ca632d3e81bd25",
+  "Angel One": "6a25c1a5bfdc2e3df8594e54be243064",
   "BharatPe": "f08be7233de58f27f4b864f87a426063",
   "Fi Money": "8e210e83784a733ac7c2546df12f0f33",
   "Goldman Sachs": "ac7a341ca4fe32c98a31119d3cdce0c7",
@@ -50,17 +50,17 @@
   "BlackRock": "575605087aa92fd878793c5896f21048",
   "Axis Bank": "5f9c8a0d9d7fc01b5e80c4143d10628f",
   "HDFC Bank": "d00f526cdcfbf66430326f6f5f9cc9f9",
-  "Snowflake": "385baded9381491217d5e231a0e85587",
+  "Snowflake": "bb4ae78cf61754453e10167b93dd67ce",
   "Accenture": "11d2e4a102d98db7c54150ebe6edb620",
-  "Capgemini": "3cc3bfa42aea7b169382c60fb2721738",
+  "Capgemini": "19e52104b3f9c46823fa1976521ff207",
   "Deloitte": "f2c528d235bfdc3dcb211fe9feda5cea",
-  "BCG": "e802e046042e7e3fafa564535e3f1134",
+  "BCG": "99edddfc4fc9ab42c7b42b278b4e70a8",
   "Bain & Company": "e4821b2e16848855cf67056578fe0025",
   "EY": "459010e6367137335ba802865d0a6be9",
   "PwC": "abc21ad3c3bb2d699e7479e36c44d314",
   "KPMG": "5a9d12df0d703d1e6ac591a1c45160e0",
   "ThoughtWorks": "205fc4ea06118b4ffc5fbf97529dbfc4",
-  "ARM": "23a8a8e87a2d4fa3d8ec65149cf7a146",
+  "ARM": "9ba094ed882b67f68e5b74d26e6e1ab7",
   "Unacademy": "71c925534fdb358eed37e21f07d5b3a9",
   "Tata 1mg": "7250578cb652bc4c28503267e28ca73f",
   "Cult.fit": "ee7ee942fdd3c951680ae061ac0b33c2",
@@ -69,16 +69,16 @@
   "Zoho": "82fd57059abf03dfee9506b2bbe39095",
   "Darwinbox": "401c59c16a2c960511c75bd82ca21b49",
   "HotStar": "1baa69b450ddcdaba94a0bf6f36dde9e",
-  "Intuit": "91707ac6016b191836931e183a0cf8cc",
-  "PayPal": "d0d73e1ed2abb645cce2335aa53e0673",
-  "Mastercard": "51ba4c803c9caf7fb015480e630b53ac",
+  "Intuit": "68c147183472554aac07d0e20676986d",
+  "PayPal": "46cdc3c3d5b8158fc10b921e48ff3659",
+  "Mastercard": "fa3bc10055f3cd86ce856252ff249efb",
   "American Express": "d6325b844ad46d0c4e6e3206725e1784",
-  "Expedia": "fdd2450eed2a10d6b55d306d8ca7b9aa",
+  "Expedia": "7b08b783dd4065fc0a47c2cc6c0018a3",
   "Walmart Global Tech": "2a3aae835bda9b9b089dfe353f17aef0",
   "Palo Alto Networks": "9b4431499b906a2129de29f6302c2eaa",
   "Zscaler": [
-    "https://job-boards.greenhouse.io/zscaler/jobs/5262579007|||Associate Product Sales Account Executive |||Remote - USA",
-    "https://job-boards.greenhouse.io/zscaler/jobs/5263575007|||Customer Support Associate I|||Bangalore, IND; Mohali, IND"
+    "https://job-boards.greenhouse.io/zscaler/jobs/5263575007|||Customer Support Associate I|||Bangalore, IND; Mohali, IND",
+    "https://job-boards.greenhouse.io/zscaler/jobs/5262579007|||Associate Product Sales Account Executive |||Remote - USA"
   ],
   "Pure Storage": [
     "https://job-boards.greenhouse.io/purestorage/jobs/7953513|||Associate System Engineer, SE Excellence Center - ANZ|||Bangalore, India"
@@ -86,19 +86,19 @@
   "GlobalLogic": "9bf559c905953913aceb0f377c9f6f5d",
   "Persistent Systems": "4c6a222a25cd18cdeccdeffc7bb74743",
   "Mphasis": "a3318f06e1cd1b8337718077a76be953",
-  "Lam Research": "96a26982278f6eb36019a973268c9e5c",
-  "Applied Materials": "176696bbcbaaeb429f028764b1b1addd",
-  "Societe Generale": "338ecbce653734d8e267cd11cbade77f",
+  "Lam Research": "f153d7f31bc0702ca6e38fc630a320d0",
+  "Applied Materials": "c669367a73bf6fe666d75cc872d89256",
+  "Societe Generale": "16962e31bc390ce55974bcd82067f4a8",
   "BNY Mellon": "f4b0cb1a8d824c5765ca5c1f9e01e9bb",
-  "Optum UHG": "c285e280bfc43bb749a915a5c97d7f41",
-  "Siemens": "1e9b744ae8f3632222b3e2f238f1d67d",
+  "Optum UHG": "1035569c29d70b7cbf1aa015454f4469",
+  "Siemens": "b16bc8624a9d0d256be946ffb41c1498",
   "Bosch India": "f3fe09525d64f5d82eec43478a1383eb",
-  "Honeywell": "5ee90f8e2623cb3b250cf8e35e08d333",
+  "Honeywell": "dbe4c4a7c83ac61af2b93a8aa678a10a",
   "Porter": "3eb0b842dac86f1ab655c56924ad3b47",
   "NoBroker": "ee4d884a73f46c2f5056fcfea5ed49d8",
   "Niyo": "0a04f2ef9345806ddeae1e6d7b974212",
   "Vedantu": "708dd12fe4d23fd4ad4f0644ee6165f9",
-  "Dailyhunt": "1a5d0f7808b92712ca516260e0071561",
+  "Dailyhunt": "43ebe0e8509785cc5e1767ff1152e4de",
   "Analytics Vidhya": "54f8a127ffe838fb77c378662f3867ed",
   "Commvault": [
     "https://job-boards.greenhouse.io/commvault/jobs/5458373008|||Associate Counsel|||Bangalore, India"
@@ -107,42 +107,41 @@
   "Healthifyme": "49f9a924dc886d9979d43501a6e8ee5e",
   "Charles Schwab": "8b12d1412f33a2606eb4384bd484172d",
   "Cyient": "dc06810fcef738a499e470f5493b1ce0",
-  "ABB": "f50e3c2ae5461fcaf79912d4ec120c6b",
-  "D. E. Shaw": "46d60e86f181f4c7af457458a2e0b81a",
+  "ABB": "b2ce14adba49d95c6d0b49b1ce1ddd85",
+  "D. E. Shaw": "414be2307c38193d9b9fd8b9d7ffe0e3",
   "Tower Research": "f623371f455ec015c5f66c9043423e77",
   "Arcesium": "b1a067362e0f6f2b72c0e1a554032161",
-  "Splunk": "41a7b306bf0bfcc19d24ffafb5d8a2bb",
+  "Splunk": "d191febc70d07bbb02a049562b353b9b",
   "Zeta": "93127f7b32bfb7cb7bb57df834bbb99a",
   "Grab": "3f81647b27a53215748f8d70162cae95",
   "Coinbase": [
+    "https://www.coinbase.com/careers/positions/8382720?gh_jid=8382720|||Compliance, International Investigations Associate|||Remote - Luxembourg",
+    "https://www.coinbase.com/careers/positions/8224726?gh_jid=8224726|||Compliance, International Investigations Associate|||Remote - UK",
+    "https://www.coinbase.com/careers/positions/8386659?gh_jid=8386659|||Compliance Investigations Associate|||Remote - USA",
     "https://www.coinbase.com/careers/positions/8411576?gh_jid=8411576|||Brand Partnership Associate - esports, Gaming & Internet Culture|||Remote - USA",
     "https://www.coinbase.com/careers/positions/8382718?gh_jid=8382718|||Compliance, International Investigations Associate|||Remote - Ireland",
     "https://www.coinbase.com/careers/positions/8402367?gh_jid=8402367|||International Expansion Operations Associate|||Remote - UK",
-    "https://www.coinbase.com/careers/positions/8268156?gh_jid=8268156|||Brand Partnership Associate, Sports|||Remote - USA",
-    "https://www.coinbase.com/careers/positions/8382720?gh_jid=8382720|||Compliance, International Investigations Associate|||Remote - Luxembourg",
-    "https://www.coinbase.com/careers/positions/8386659?gh_jid=8386659|||Compliance Investigations Associate|||Remote - USA",
-    "https://www.coinbase.com/careers/positions/8224726?gh_jid=8224726|||Compliance, International Investigations Associate|||Remote - UK",
-    "https://www.coinbase.com/careers/positions/8248775?gh_jid=8248775|||Broker Dealer Operations, Associate|||Remote - USA"
+    "https://www.coinbase.com/careers/positions/8268156?gh_jid=8268156|||Brand Partnership Associate, Sports|||Remote - USA"
   ],
   "Juspay": "4750756af6b6aa0599fdfdd958f66742",
   "Instacart": [
     "https://instacart.careers/job/?gh_jid=7572155|||Sales Associate|||United States - Remote",
-    "https://instacart.careers/job/?gh_jid=7558978|||Sales Associate - New York|||United States - Remote",
-    "https://instacart.careers/job/?gh_jid=7560993|||Sales Associate - San Francisco/Los Angeles|||United States - Remote"
+    "https://instacart.careers/job/?gh_jid=7560993|||Sales Associate - San Francisco/Los Angeles|||United States - Remote",
+    "https://instacart.careers/job/?gh_jid=7558978|||Sales Associate - New York|||United States - Remote"
   ],
   "Affirm": [
     "https://job-boards.greenhouse.io/affirm/jobs/8040790003|||Customer Operations Associate I|||Remote US"
   ],
   "Block (Square)": "028caa40e43580b2ef3e14789ec1d78a",
-  "Wise": "8443dcdd58d2670e6366a730a3afd7fe",
+  "Wise": "d1b8709297b98e906ea515b22a4ef28c",
   "Monzo": "5cb3317c1bbe40580e2964953aa4f586",
-  "Monday.com": "23dce7a4af5b6219bf19a8ba22e892a7",
+  "Monday.com": "293422ef035773f341ddff95fc264d1b",
   "Smartsheet": "258ecc81c15dd17a1ee779f4748b6fcb",
-  "Delivery Hero": "038c1f67cfd15ce53ba836c36441fd36",
+  "Delivery Hero": "b6e95c96321c5f2d635e886df44bc908",
   "Zalando": "44e63dc2eef6f4b2046057262a13ee23",
   "Shopee": "59f17750085f7db0d41fa62022b2f426",
-  "Chewy": "e2d5999144dcd0a368a0bb5ad533cca0",
-  "UpGrad": "5e42c202aad64970add9f2fa5b9ea219",
+  "Chewy": "d74d59bc24dceb21bc782e6e77cf2bad",
+  "UpGrad": "b201e831794de06267082c916d4878b1",
   "Kayak": "2e9c4b4065f4dcc8fa024dfc25199434",
   "Teladoc": "236f70fb45d5fc0c6b672e41d36eeeb2",
   "Pharmeasy": "4d08cb94b968ae242091960e57080511",
@@ -152,24 +151,24 @@
   "Check Point": "704daea82a9c9cf4696668370a53cc33",
   "Auth0": "a8d2d5b1e9d5fc3f42daff0044011967",
   "EA": "2842b116cf04d989f2d787dddd262abf",
-  "Activision Blizzard": "c21d372085eddf58f80d9de622b64501",
+  "Activision Blizzard": "412db3fe8d198d7f31f251d9794f723c",
   "Take-Two": "fe4df761d2d16f1d620094104a5cbc65",
   "Ubisoft": "805c431a78af207e524c5ecb920f7b48",
   "Nintendo": "830d705d9eabaad2f168564e9b9933f9",
-  "Sony Interactive": "1f5729fc2b0d5fe3398a631335c0fd0e",
-  "Epic Games": "4c7dc0ddf342d5e5294b808c4319b652",
+  "Sony Interactive": "639e0c6f4fcf62d7fcffcd20f979100a",
+  "Epic Games": "4052f036e1a05b8c06565d50267a95e8",
   "Zynga": "998a90480b011ca0a61ee74677cba122",
-  "King": "29a06449a1e22169febeda4216489a58",
+  "King": "dc8768e9392ebef6a45558f131ce427e",
   "Bumble": "6be46fe54a63953be08efda650a07661",
   "Dell": "ab2724d10b490217916b1bcc56aef48f",
   "HP": "a53c7eb312896fcca092e862c2f6b5bc",
-  "HPE": "ff6140852927048212fed1513ff60048",
+  "HPE": "fd1a9f807d3fe12b01840741daf15add",
   "NetApp": "406cc22bbe57c94ab9868639c98af568",
-  "Juniper": "badd3eec47e5010b8fbb9c08528b7725",
+  "Juniper": "6ab084bdff6b359ed4388afade9ba057",
   "Lockheed Martin": "b8529e0646cb2ac9e73ea74aa7a26a1c",
   "Northrop Grumman": "d9ea8c7fc469b51718873bfcd23a6fab",
   "Raytheon": "f2fdb8ca50f83f74aeeb9d194b7d6b63",
-  "Waymo": "1182d8ef2cfb03847741830144731169",
+  "Waymo": "7749ebd6caf2cc096bf56480620f4246",
   "DuckDuckGo": "ca4b3d37fca4d098f4e5d98ee8014d12",
   "Flexport": [
     "https://job-boards.greenhouse.io/flexport/jobs/8411338|||Air Operations Associate, Chennai|||Chennai, India"
@@ -178,9 +177,9 @@
   "Fastly": [
     "https://www.fastly.com/about/jobs/apply?gh_jid=7912473|||Associate Threat Detection Analyst (Japanese & English speaking)|||Australia (Remote)"
   ],
-  "Qualtrics": "6397d565ccc9f6cb3f50df831201140e",
+  "Qualtrics": "449d7b2aaad66007c6ad48e10c49d890",
   "Slack": "21daac288d5b2c113825918e24233261",
-  "Tableau": "b1c0b53f8b0fb60eaf61fa0f70ba72ce",
+  "Tableau": "adcad4e49d5ac45b53e93baa8135e1e6",
   "Klarna": "3f838cd3d06ae27e585188d002955140",
   "Meta": "465e0724516de0794117c9fb07f48ab0",
   "Elastic": [
@@ -190,14 +189,14 @@
   "Roblox": [
     "https://careers.roblox.com/jobs/8204513?gh_jid=8204513|||Junior Critical Harms Investigations & Incident Management Specialist|||Gurugram, Haryana, India"
   ],
-  "Micron": "a8cb433208465e699d7e0ef043cb6804",
-  "Samsung R&D": "adcee0bc34b13f6f501f8ddb76298664",
+  "Micron": "ae38d5e630640f29c1fad24892278b48",
+  "Samsung R&D": "92b44005784ad4cf6e120a321d19055a",
   "CrowdStrike": "5e2f0e291a98a0745f79e31c0add13bd",
-  "State Street": "ae9c25d23903c0017a5b7e68d1110d68",
-  "Blue Origin": "925d335fa4c2d61e9f9e397f762680c1",
-  "Medallia": "5f4da8296aacb99231c4809faa378146",
-  "Nvidia": "dac60d9df47e96786475cd5a2354238c",
-  "Adobe": "f0a94894fced84c298b1020a8991c84f",
+  "State Street": "1009ec19e2495153edf768997f77d10e",
+  "Blue Origin": "06a6f0ec90e71170adb64d2965e57a20",
+  "Medallia": "7e6a2e5d5bbe55da4c97de2e989be6d0",
+  "Nvidia": "4dd257758ec137ea4ee9ed568183fbc0",
+  "Adobe": "8ddff91b28c58412dd4801bcd3817f09",
   "MediaTek": "a04ec91e01a1a17e6d5cc5905b374908",
   "InMobi": [
     "https://job-boards.greenhouse.io/inmobi/jobs/8207411|||Intern - Creative & Communications, People Team |||Bangalore"
@@ -212,15 +211,15 @@
   "Mixpanel": [
     "https://job-boards.greenhouse.io/mixpanel/jobs/7773373|||Software Engineer, Growth (New Grad)|||San Francisco, US (Remote)"
   ],
-  "ServiceNow": "ed91f837fcaaef1bea3a1a1703fe40c0",
+  "ServiceNow": "23a0ae3ccb4049940d8e82b5d49abd9f",
   "Cadence": "3f39421b0b42925953a1a730a98253ee",
-  "Fidelity": "c714c82dad8197dadc9c79a4b2ce145b",
+  "Fidelity": "75a1d8ba5fe5d9fc4217b4d3e927511f",
   "Druva": [
     "https://www.druva.com/why-druva/explore/careers/jobs/8653092002/?gh_jid=8653092002|||Associate Technical Support Engineer|||Pune, Maharashtra, India"
   ],
   "Revolut": "02576f2a6607caabbae8f7b3507ef0ad",
-  "TSMC": "a2b4c56eebd9b997eb7b651c6539eedb",
-  "WSO2": "1a1725874ec467b2206ba182869a876f",
+  "TSMC": "414f6879b02e06fd36c97290a57924a4",
+  "WSO2": "b3f7567200df8d6f5a96a9fbabaf69e8",
   "Slice": [
     "https://slice.careers/careers-listing?gh_jid=8026534|||Payroll Associate|||US Remote"
   ],
@@ -236,15 +235,15 @@
   "Databricks": [
     "https://databricks.com/company/careers/open-positions/job?gh_jid=8482370002|||Business Operations Associate|||Bengaluru, India; Mumbai, India"
   ],
-  "Heroku": "6d5e7914591c291b00d442ee31d291aa",
-  "Visa": "3d83ebca73573775950ac7c9d98a6e0c",
+  "Heroku": "6c13f1f66a9a28f884bc036ca5d49302",
+  "Visa": "fee42ebfcf79e4d4feb929fb45aefc70",
   "Coupang": [
     "https://www.coupang.jobs/en/jobs/?gh_jid=7938474|||Intern - Software Engineer|||Bengaluru",
     "https://www.coupang.jobs/en/jobs/?gh_jid=7940566|||Intern - Software Engineer|||Hyderabad"
   ],
-  "Seagate": "a7b6761b7d9b75634d4ce552c1705ac6",
+  "Seagate": "47f289c6332e686ae069dbde1ffe453f",
   "MakeMyTrip": "7b3c860731ae46d0ffd17ebd03fdd185",
-  "Twitter / X": "d02e921a23cd8f2564965e758508dc62",
+  "Twitter / X": "16ac31037e695ed4b505da6602505169",
   "CoinDCX": "569a118f2b64ceb74325c9a9915edc2f",
   "Nazara Games": "89f66e8a17dc8c9552559b30f1de5d18",
   "Marvell": "2a4ca91e20003ee7bcd870a1ea638c04",
@@ -256,10 +255,10 @@
     "https://careers.datadoghq.com/detail/8222279/?gh_jid=8222279|||Customer Success Associate (Commercial Accounts)|||Bangalore, India"
   ],
   "Physics Wallah": "39dbc9d08e57b803db47731ba2f852b6",
-  "Pinterest": "8b2187cba8f52f4adaebecab13a6bdee",
+  "Pinterest": "e92c4a04fa4cb193acf6f2ade1d28d01",
   "Reddit": [
-    "https://job-boards.greenhouse.io/reddit/jobs/8148089|||Associate General Counsel, Ads Product|||Remote - United States",
     "https://job-boards.greenhouse.io/reddit/jobs/8234154|||International Payroll Analyst|||Remote - United Kingdom",
+    "https://job-boards.greenhouse.io/reddit/jobs/8148089|||Associate General Counsel, Ads Product|||Remote - United States",
     "https://job-boards.greenhouse.io/reddit/jobs/8192369|||International Payroll Analyst|||Remote - United States"
   ],
   "Deliveroo": [
@@ -268,11 +267,11 @@
   "Netlify": [
     "https://job-boards.greenhouse.io/netlify/jobs/8806100002|||Customer Success Associate (Denver, CO)|||Remote"
   ],
-  "Philips": "264fb3cfc754ded7eb3b0add6648a39b",
+  "Philips": "d74c2ec0793fd288553f17c258540da3",
   "Airtable": [
     "https://job-boards.greenhouse.io/airtable/jobs/8905022002|||Renewals Associate|||Remote - US"
   ],
-  "Synopsys": "d2216b65b00752076647ca6abe82961c",
-  "Unity": "5f0aecf3c199e40b967bfeb95bdd75f5",
-  "Pony.ai": "3c65a6fcc50f4945420a1f1ba4676420"
+  "Synopsys": "d21a51bc9e5f5d334cdc81430937b8c2",
+  "Unity": "e1f9c3a789f68e801ef0d5c47e5d7e87",
+  "Pony.ai": "371a309c20c210a7bef5fcd08cc70c22"
 }
